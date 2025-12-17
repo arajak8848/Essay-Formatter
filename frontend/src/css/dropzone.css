@@ -1,0 +1,18 @@
+.dropzone {
+    border: 2px dashed #cccccc;
+    border-radius: 5px;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+}
+
+.dropzone:hover {
+    border-color: #666666;
+}
+
+.dropzone p {
+    margin: 0;
+    font-size: 16px;
+    color: #cccccc;
+}

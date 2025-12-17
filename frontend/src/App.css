@@ -1,0 +1,82 @@
+#root {
+  
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.App {
+  font-family: 'Times New Roman', Times, serif;
+  display: flex;
+  flex-direction: row;
+  
+}
+
+.AppHeader {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.container-1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+
+  .create-buttons {
+      display: flex;
+      gap: 1rem;
+      
+    }
+}
+
+.DocxButton{
+    background-color: #0a66c2;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+  }
+
+.PdfButton{
+    background-color: #e30909;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+  }
+
+.container-2 {
+  width: 595px;
+  height: 842px;
+  border: 1px solid #ccc;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 1rem;
+
+  background-color: green;
+  margin-right: 6.5rem;
+  margin-left: 6.5rem;
+}
+
+.container-3 {
+  
+  display: flex;
+  flex-direction: column;
+  align-items: right;
+  gap: 1rem;
+  flex-grow:1;
+
+  background-color: red;
+}
+
